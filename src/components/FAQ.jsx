@@ -9,7 +9,7 @@ const faqs = [
   },
   {
     question: "What are your clinic timings?",
-    answer: "We are open Monday to Saturday from 11:00 AM – 3:00 PM and 6:00 PM – 10:00 PM. On Sunday, we are open in the evening only from 6:00 PM – 10:00 PM."
+    answer: "We are open Monday to Saturday from 11:00 AM – 3:00 PM and 6:00 PM – 10:00 PM. We are closed on Sundays."
   },
   {
     question: "Do you accept walk-ins or do I need an appointment?",

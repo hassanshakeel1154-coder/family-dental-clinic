@@ -12,13 +12,6 @@ export default function Doctors() {
       badge: null
     },
     {
-      name: "Dr. Irsa Shahid",
-      role: "Full-time Dental Consultant",
-      qualifications: "BDS, RDS",
-      icon: <Star className="w-8 h-8 text-brand-red mb-4" />,
-      badge: "Most Reviewed"
-    },
-    {
       name: "Our Dental Team",
       role: "General & Specialist Dentists",
       qualifications: "Dedicated professionals providing comprehensive care",
@@ -38,7 +31,7 @@ export default function Doctors() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
           {doctors.map((doc, idx) => (
             <motion.div 
               key={idx}

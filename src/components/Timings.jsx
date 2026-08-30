@@ -8,7 +8,7 @@ const schedule = [
   { day: 'Thursday', hours: '11:00 AM – 3:00 PM, 6:00 PM – 10:00 PM' },
   { day: 'Friday', hours: '11:00 AM – 3:00 PM, 6:00 PM – 10:00 PM' },
   { day: 'Saturday', hours: '11:00 AM – 3:00 PM, 6:00 PM – 10:00 PM' },
-  { day: 'Sunday', hours: '6:00 PM – 10:00 PM' },
+  { day: 'Sunday', hours: 'Closed' },
 ];
 
 export default function Timings() {
@@ -33,10 +33,6 @@ export default function Timings() {
       
       if (day >= 1 && day <= 6) { // Mon-Sat
         if ((time >= 11 && time < 15) || (time >= 18 && time < 22)) {
-          open = true;
-        }
-      } else if (day === 0) { // Sunday
-        if (time >= 18 && time < 22) {
           open = true;
         }
       }
@@ -105,9 +101,11 @@ export default function Timings() {
           <div className="p-6 md:p-8">
             <div className="flex flex-col divide-y divide-gray-100">
               {schedule.map((item, index) => (
-                <div key={index} className="flex justify-between py-4 text-base md:text-lg">
+                <div key={index} className={`flex justify-between py-4 text-base md:text-lg ${item.hours === 'Closed' ? 'opacity-50' : ''}`}>
                   <span className="font-semibold text-gray-800">{item.day}</span>
-                  <span className="text-gray-600 text-right">{item.hours}</span>
+                  <span className={`text-right ${item.hours === 'Closed' ? 'text-gray-400 font-medium' : 'text-gray-600'}`}>
+                    {item.hours}
+                  </span>
                 </div>
               ))}
             </div>

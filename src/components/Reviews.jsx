@@ -22,11 +22,6 @@ const reviews = [
     author: "Noshaba Haris",
     rating: 5,
     text: "I had root canal done by Dr. Irsa, she did great job. She is so professional and very kind with patients. Highly recommended."
-  },
-  {
-    author: "Kishwer Rizvi",
-    rating: 5,
-    text: "Dr. Shaista is an expert and a professional dentist. We may trust her."
   }
 ];
 

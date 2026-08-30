@@ -71,7 +71,7 @@ export default function Footer() {
               </li>
               <li className="flex justify-between pt-1">
                 <span>Sunday</span>
-                <span>6 PM - 10 PM</span>
+                <span>Closed</span>
               </li>
             </ul>
             <div className="mt-6">
