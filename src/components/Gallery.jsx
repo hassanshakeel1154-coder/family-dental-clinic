@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { X, ChevronLeft, ChevronRight, Maximize2 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
-import Photo1 from '../assets/About.jpg';
+import Photo1 from '../assets/Storefront_New.jpg.jpeg';
 import Photo2 from '../assets/Clinic_photo_1.jpg';
 import Photo3 from '../assets/Clinic_photo_2.jpg';
 import Photo4 from '../assets/Clinic_photo.jpeg';

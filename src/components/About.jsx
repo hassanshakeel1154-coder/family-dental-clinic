@@ -1,6 +1,6 @@
 import React from 'react';
 import { ShieldCheck, Clock, CheckCircle2, UserCheck, HeartHandshake, Banknote } from 'lucide-react';
-import AboutImg from '../assets/About.jpg';
+import AboutImg from '../assets/Storefront_New.jpg.jpeg';
 import { motion } from 'framer-motion';
 
 export default function About() {
