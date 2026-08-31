@@ -6,15 +6,15 @@ export default function Doctors() {
   const doctors = [
     {
       name: "Dr. Mirza Hamid Baig",
-      role: "Maxillofacial Surgeon",
-      qualifications: "MFDRCS, Assistant Professor of Oral Medicine, Sir Syed Medical College",
+      role: "Visiting Consultant & Maxillofacial Surgeon",
+      qualifications: "Assistant Professor Dr. Mirza Hamid Baig (MFDRCS) serves as our Visiting Consultant for complex surgical care, specializing in wisdom teeth removal, dental implants, and jaw cyst treatments.",
       icon: <Award className="w-8 h-8 text-brand-red mb-4" />,
       badge: null
     },
     {
-      name: "Our Dental Team",
+      name: "General Dental Team",
       role: "General & Specialist Dentists",
-      qualifications: "Dedicated professionals providing comprehensive care",
+      qualifications: "Our team of general dentists offer complete care for all ages, including cleanings, fillings, root canals, crowns, teeth whitening, and pediatric dentistry.",
       icon: <Users className="w-8 h-8 text-brand-red mb-4" />,
       badge: null
     }
@@ -39,7 +39,7 @@ export default function Doctors() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.5, delay: idx * 0.1 }}
-              className="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 p-8 border border-gray-100 relative group overflow-hidden"
+              className="bg-white rounded-2xl shadow-sm hover:shadow-xl transition-all duration-300 p-8 border border-gray-100 relative group overflow-hidden flex flex-col h-full"
             >
               {doc.badge && (
                 <div className="absolute top-4 right-4 bg-yellow-100 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1">
@@ -54,7 +54,7 @@ export default function Doctors() {
               
               <h3 className="text-xl font-bold text-gray-900 mb-2">{doc.name}</h3>
               <p className="text-brand-red font-medium mb-3">{doc.role}</p>
-              <p className="text-gray-600 text-sm leading-relaxed">
+              <p className="text-gray-600 text-sm leading-relaxed flex-1">
                 {doc.qualifications}
               </p>
             </motion.div>
